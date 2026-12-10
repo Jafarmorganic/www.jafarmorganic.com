@@ -1,0 +1,506 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore JaFarm's vision for integrated farming, renewable energy, resource recovery, and sustainable agricultural solutions in Haiti.">
+<title>Integrated Farm Solutions | JaFarm LLC</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  color: #26352a;
+  background: #f7f9f5;
+}
+
+header {
+  background: white;
+  color: #174B35;
+  padding: 12px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0,0,0,.09);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #174B35;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logo img {
+  width: 53px;
+  height: 53px;
+  object-fit: contain;
+}
+
+.logo span {
+  color: #D6A84F;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+nav a {
+  color: #174B35;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #D6A84F;
+}
+
+.language-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.language-selector img {
+  display: block;
+  width: 32px;
+  height: 22px;
+  object-fit: cover;
+}
+
+.menu-toggle {
+  display: none;
+  background: #174B35;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 9px 13px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 500px;
+  padding: 70px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(10,35,20,.35),rgba(10,35,20,.35)),
+    url("../jafarm-home-banner.png") center center / cover no-repeat;
+  background-color: #174B35;
+  color: white;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 62px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 720px;
+}
+
+section {
+  padding: 65px 8%;
+}
+
+.section-heading {
+  color: #174B35;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.section-intro {
+  max-width: 900px;
+  margin-bottom: 25px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.content-card {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.07);
+  border-top: 4px solid #83ad4e;
+}
+
+.content-card h3 {
+  color: #174B35;
+  margin-bottom: 12px;
+  font-size: 21px;
+}
+
+.soft-section {
+  background: #eaf1e5;
+}
+
+.highlight-section {
+  background: #174B35;
+  color: white;
+}
+
+.highlight-section .section-heading {
+  color: #D6A84F;
+}
+
+.cta {
+  text-align: center;
+  background: #eaf1e5;
+}
+
+.cta p {
+  max-width: 780px;
+  margin: 0 auto 25px;
+}
+
+.cta a {
+  display: inline-block;
+  background: #174B35;
+  color: white;
+  padding: 13px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cta a:hover {
+  background: #28653d;
+}
+
+footer {
+  background: #102d1d;
+  color: white;
+  padding: 30px 8%;
+  text-align: center;
+}
+
+footer p {
+  margin-top: 10px;
+}
+
+@media (max-width: 1100px) {
+  header {
+    flex-wrap: wrap;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 850px) {
+  header {
+    justify-content: space-between;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 0;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  nav a {
+    width: 100%;
+    padding: 11px 5px;
+    border-top: 1px solid #eee;
+    font-size: 15px;
+  }
+
+  .language-selector {
+    margin-left: auto;
+  }
+
+  .hero {
+    padding: 65px 7%;
+  }
+
+  section {
+    padding: 48px 7%;
+  }
+}
+
+@media (max-width: 550px) {
+  .logo {
+    font-size: 20px;
+  }
+
+  .logo img {
+    width: 43px;
+    height: 43px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="../index.html">
+    <img src="../JaFarm%20Small%20Logo.png" alt="JaFarm Logo">
+    <div>Ja<span>Farm</span></div>
+  </a>
+
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">
+    ☰
+  </button>
+
+  <nav id="mainNav">
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="sustainable-agriculture.html">Agriculture</a>
+    <a href="livestock-aquaculture.html">Livestock</a>
+    <a href="integrated-farm-solutions.html">Solutions</a>
+    <a href="community-impact.html">Community</a>
+    <a href="our-land.html">Our Land</a>
+    <a href="founder-partnerships-contact.html">Contact</a>
+  </nav>
+
+  <div class="language-selector">
+    <a href="../index.html" title="English" aria-label="English">
+      <img src="../us-flag.png" alt="English">
+    </a>
+    <a href="../index-fr.html" title="Français" aria-label="Français">
+      <img src="../fr-flag.png" alt="Français">
+    </a>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>Integrated Farm Solutions</h1>
+    <p>
+      Connecting agriculture, livestock, aquaculture, renewable energy,
+      and resource recovery to build a more productive and resilient
+      farming system.
+    </p>
+  </div>
+</div>
+
+<section>
+  <h2 class="section-heading">A Connected Approach to Farming</h2>
+  <p class="section-intro">
+    JaFarm is developing a vision for an integrated agricultural
+    system in Anse d'Hainault, Haiti. The goal is to connect different
+    farm activities so that resources can be used responsibly,
+    agricultural waste can become a useful resource, and food
+    production can support local development.
+  </p>
+  <p class="section-intro">
+    Rather than treating each activity separately, our approach
+    considers how crops, livestock, fish farming, composting,
+    energy, water, and agricultural education can complement
+    one another.
+  </p>
+</section>
+
+<section class="soft-section">
+  <h2 class="section-heading">Our Integrated Systems</h2>
+  <p class="section-intro">
+    The following systems represent planned areas of development.
+    Their implementation will depend on funding, infrastructure,
+    partnerships, technical planning, and local conditions.
+  </p>
+
+  <div class="content-grid">
+
+    <div class="content-card">
+      <h3>1. Agricultural Production</h3>
+      <p>
+        Cultivation of corn, cassava, soybeans, and other suitable
+        crops to support food security, local markets, and the
+        production of agricultural inputs.
+      </p>
+    </div>
+
+    <div class="content-card">
+      <h3>2. Livestock Integration</h3>
+      <p>
+        Planned production involving pigs, goats, poultry, and
+        rabbits. Crop residues and properly processed feed
+        ingredients may help support animal nutrition.
+      </p>
+    </div>
+
+    <div class="content-card">
+      <h3>3. Aquaculture</h3>
+      <p>
+        Development of fish farming as a complementary source
+        of food and agricultural activity, with responsible
+        water management and appropriate production methods.
+      </p>
+    </div>
+
+    <div class="content-card">
+      <h3>4. Animal Feed Production</h3>
+      <p>
+        A planned feed-processing operation could include
+        grain grinding, cassava and breadfruit processing,
+        mixing, drying, and packaging to support livestock
+        nutrition and reduce dependence on outside supplies.
+      </p>
+    </div>
+
+    <div class="content-card">
+      <h3>5. Composting and Resource Recovery</h3>
+      <p>
+        Responsible recovery of suitable organic materials
+        through composting and other appropriate methods.
+        The objective is to reduce waste and return useful
+        nutrients to agricultural soils.
+      </p>
+    </div>
+
+    <div class="content-card">
+      <h3>6. Renewable Energy</h3>
+      <p>
+        Exploration of solar power, biogas, battery storage,
+        and other suitable renewable energy technologies
+        to support future farm operations.
+      </p>
+    </div>
+
+    <div class="content-card">
+      <h3>7. Water Management</h3>
+      <p>
+        Planning for water storage, distribution, conservation,
+        and appropriate treatment systems to support crops,
+        livestock, sanitation, and aquaculture.
+      </p>
+    </div>
+
+    <div class="content-card">
+      <h3>8. Farm Infrastructure</h3>
+      <p>
+        Future infrastructure may include animal shelters,
+        storage facilities, processing areas, equipment
+        spaces, farm access, and appropriate cold-storage
+        solutions.
+      </p>
+    </div>
+
+    <div class="content-card">
+      <h3>9. Smart Farm Technology</h3>
+      <p>
+        Exploring practical digital tools, sensors, and
+        monitoring systems to improve farm management,
+        resource efficiency, production planning, and
+        operational decisions.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2 class="section-heading">How the Systems Work Together</h2>
+  <p class="section-intro">
+    Integration is about creating responsible connections
+    between farm activities. For example, suitable crop
+    by-products may be considered for animal feed, while
+    properly managed organic materials may be composted
+    and returned to the soil.
+  </p>
+  <p class="section-intro">
+    Renewable energy and efficient water systems can help
+    support production, while careful planning and monitoring
+    can improve the use of land, labor, and other resources.
+    All such activities require appropriate safety,
+    environmental, and animal-welfare practices.
+  </p>
+</section>
+
+<section class="highlight-section">
+  <h2 class="section-heading">Designed for Haiti's Agricultural Future</h2>
+  <p>
+    JaFarm's long-term vision is to develop a practical model
+    that responds to local opportunities and challenges in
+    Anse d'Hainault and the wider Grand'Anse region.
+  </p>
+  <br>
+  <p>
+    By connecting food production, responsible resource
+    management, agricultural learning, and community
+    participation, we aim to contribute to stronger local
+    livelihoods and greater food security.
+  </p>
+</section>
+
+<section class="cta">
+  <h2 class="section-heading">Build This Vision With Us</h2>
+  <p>
+    We welcome collaboration with agricultural experts,
+    equipment suppliers, universities, community organizations,
+    foundations, donors, and development partners who share
+    our commitment to sustainable agriculture.
+  </p>
+  <a href="mailto:info@jafarmorganic.com">Partner With JaFarm</a>
+</section>
+
+</main>
+
+<footer>
+  <div class="logo" style="justify-content:center;">
+    <img src="../JaFarm%20Small%20Logo.png" alt="JaFarm Logo">
+    <div>Ja<span>Farm</span></div>
+  </div>
+  <p>Food Security | Environmental Stewardship</p>
+  <p>Growing a Sustainable Future</p>
+  <p>&copy; 2026 JaFarm LLC. All Rights Reserved.</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("mainNav").classList.toggle("open");
+}
+</script>
+
+</body>
+</html>
