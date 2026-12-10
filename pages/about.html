@@ -21,74 +21,106 @@ body {
   background: #f7f9f5;
 }
 
+
 header {
-  background: #123b25;
-  color: white;
-  padding: 15px 7%;
+  background: white;
+  color: #174B35;
+  padding: 12px 5%;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
+  justify-content: space-between;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0,0,0,.09);
+ 
+}
+
+
+
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #174B35;
 }
 
 .logo {
   display: flex;
   align-items: center;
-  gap: 12px;
-  font-size: 28px;
+  gap: 10px;
+  font-size: 25px;
   font-weight: bold;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
+  color: #174B35;
+  text-decoration: none;
 }
 
 .logo img {
-  width: 52px;
-  height: 52px;
+  width: 53px;
+  height: 53px;
   object-fit: contain;
-  border-radius: 50%;
+  border-radius: 0;
 }
 
+
 .logo span {
-  color: #a8d66d;
+  color: #D6A84F;
 }
+
 
 nav {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 20px;
+  gap: 17px;
 }
 
 nav a {
-  color: white;
+  color: #174B35;
   text-decoration: none;
-  font-weight: bold;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s ease;
 }
 
 nav a:hover {
-  color: #a8d66d;
+  color: #D6A84F;
 }
 
 .language-selector {
   display: flex;
+  align-items: center;
   gap: 12px;
-  font-size: 23px;
+}
+
+.language-selector img {
+  display: block;
+  width: 32px;
+  height: 22px;
+  object-fit: cover;
 }
 
 .language-selector a {
   text-decoration: none;
 }
 
+
 .hero {
-  min-height: 390px;
-  padding: 90px 8%;
+  min-height: 500px;
+  padding: 60px 8%;
   display: flex;
   align-items: center;
   background:
-    linear-gradient(rgba(10,35,20,.60),rgba(10,35,20,.60)),
-    url("../JaFarm%20Logo%20Brand%20Banner.png") center/cover no-repeat;
+    linear-gradient(rgba(10,35,20,.20),rgba(10,35,20,.20)),
+    url("../jafarm-home-banner.png") center center / contain no-repeat;
+  background-color: #174B35;
   color: white;
 }
+
 
 .hero-content {
   max-width: 780px;
@@ -210,13 +242,59 @@ footer p {
   margin-top: 10px;
 }
 
-@media (max-width: 700px) {
+
+.menu-toggle {
+  display: none;
+  background: #174B35;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 9px 13px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+  nav {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 850px) {
   header {
-    justify-content: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .menu-toggle {
+    display: block;
   }
 
   nav {
-    justify-content: center;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 0;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  nav a {
+    width: 100%;
+    padding: 11px 5px;
+    border-top: 1px solid #eee;
+    font-size: 15px;
+  }
+
+  .language-selector {
+    margin-left: auto;
   }
 
   .hero {
@@ -231,26 +309,55 @@ footer p {
     padding: 48px 7%;
   }
 }
+
+@media (max-width: 550px) {
+  .logo {
+    font-size: 20px;
+  }
+
+  .logo img {
+    width: 43px;
+    height: 43px;
+  
+  }
+}
 </style>
 </head>
 
 <body>
 
-<header>
-  <div class="logo">
-    <img src="../JaFarm%20Logo%20Website%20%26%20Presentation.png" alt="JaFarm Logo">
-    <div>Ja<span>Farm</span></div>
-  </div>
 
-  <nav>
+<header>
+  <a class="logo" href="../index.html">
+    <img src="../JaFarm%20Small%20Logo.png" alt="JaFarm Logo">
+    <div>Ja<span>Farm</span></div>
+  </a>
+
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">
+    ☰
+  </button>
+
+  <nav id="mainNav">
     <a href="../index.html">Home</a>
-    <a href="about.html">About JaFarm</a>
-    <span class="language-selector">
-      <a href="../index.html" title="English">🇺🇸</a>
-      <a href="../index-fr.html" title="Français">🇫🇷</a>
-    </span>
+    <a href="about.html">About</a>
+    <a href="sustainable-agriculture.html">Agriculture</a>
+    <a href="livestock-aquaculture.html">Livestock</a>
+    <a href="integrated-farm-solutions.html">Solutions</a>
+    <a href="community-impact.html">Community</a>
+    <a href="our-land.html">Our Land</a>
+    <a href="founder-partnerships-contact.html">Contact</a>
   </nav>
+
+  <div class="language-selector">
+    <a href="../index.html" title="English" aria-label="English">
+      <img src="../us-flag.png" alt="English">
+    </a>
+    <a href="../index-fr.html" title="Français" aria-label="Français">
+      <img src="../fr-flag.png" alt="Français">
+    </a>
+  </div>
 </header>
+
 
 <main>
 
@@ -451,13 +558,19 @@ footer p {
 
 <footer>
   <div class="logo" style="justify-content:center;">
-    <img src="../JaFarm%20Logo%20Website%20%26%20Presentation.png" alt="JaFarm Logo">
+   <img src="../JaFarm%20Small%20Logo.png" alt="JaFarm Logo">
     <div>Ja<span>Farm</span></div>
   </div>
   <p>Food Security | Environmental Stewardship</p>
   <p>Growing a Sustainable Future</p>
   <p>&copy; 2026 JaFarm LLC. All Rights Reserved.</p>
 </footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("mainNav").classList.toggle("open");
+}
+</script>
 
 </body>
 </html>
