@@ -40,15 +40,17 @@ white-space:nowrap;
 font-size:23px;
 text-decoration:none;
 }   
-.hero{
-min-height:650px;
-height:auto;
-padding:60px 8%;
-display:flex;
-align-items:center;
-background:linear-gradient(rgba(10,35,20,.10),rgba(10,35,20,.10)),url("jafarm-home-banner.png") center center / contain no-repeat;
-background-color:#174B35;
-color:white;
+.hero {
+  min-height: 0;
+  aspect-ratio: 5 / 3;
+  padding: 60px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(10,35,20,.10),rgba(10,35,20,.10)),
+    url("jafarm-home-banner.png") center center / 100% 100% no-repeat;
+  background-color: #174B35;
+  color: white;
 }
 .hero-content{max-width:750px}
 .hero h1{font-size:clamp(38px,6vw,65px);line-height:1.15;margin-bottom:22px}
