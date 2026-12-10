@@ -30,6 +30,16 @@ border-radius:50%;
 nav{display:flex;flex-wrap:wrap;gap:18px}
 nav a{color:white;text-decoration:none;font-size:14px}
 nav a:hover{color:#a8d66d}
+ .languages{
+display:flex;
+gap:12px;
+align-items:center;
+white-space:nowrap;
+}
+.languages a{
+font-size:23px;
+text-decoration:none;
+}   
 .hero{
 min-height:650px;
 height:auto;
@@ -68,6 +78,7 @@ footer p{margin:7px 0;font-size:14px}
 @media(max-width:650px){
 header{justify-content:center}
 nav{justify-content:center}
+.languages{justify-content:center}
 .hero{padding:75px 7%}
 section{padding:55px 7%}
 }
@@ -92,11 +103,12 @@ section{padding:55px 7%}
 <a href="#virtual-tour">Visite virtuelle</a>
 <a href="#founder">Fondateur</a>
 <a href="#contact">Contact</a>
-<span class="language-selector">
-<a href="index.html" title="English">🇺🇸</a>
-<a href="index-fr.html" title="Français">🇫🇷</a>
-</span>
 </nav>
+
+<div class="languages">
+<a href="index.html" aria-label="English">🇺🇸</a>
+<a href="index-fr.html" aria-label="Français">🇫🇷</a>
+</div>
 </header>
 
 <main>
