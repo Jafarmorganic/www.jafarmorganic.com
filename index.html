@@ -102,15 +102,17 @@ nav a:hover { color: var(--gold); }
   cursor: pointer;
 }
 
-.hero{
-min-height:650px;
-height:auto;
-padding:60px 8%;
-display:flex;
-align-items:center;
-background:linear-gradient(rgba(10,35,20,.10),rgba(10,35,20,.10)),url("jafarm-home-banner.png") center center / contain no-repeat;
-background-color:#174B35;
-color:white;
+.hero {
+  min-height: 0;
+  aspect-ratio: 5 / 3;
+  padding: 60px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(10,35,20,.10),rgba(10,35,20,.10)),
+    url("jafarm-home-banner.png") center center / 100% 100% no-repeat;
+  background-color: #174B35;
+  color: white;
 }
 
 .hero-content { max-width: 760px; }
@@ -328,7 +330,12 @@ footer a { color: #E8C36F; }
   .brand img { width: 43px; height: 43px; }
   .cards { grid-template-columns: 1fr; }
   section { padding: 55px 6%; }
-  .hero { min-height: 520px; padding: 65px 7%; }
+ .hero {
+  aspect-ratio: auto;
+  min-height: 520px;
+  padding: 65px 7%;
+  background-size: contain;
+}
   .hero p { font-size: 16px; }
 }
 </style>
