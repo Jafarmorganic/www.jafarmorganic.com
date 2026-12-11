@@ -40,14 +40,7 @@ header {
 
 
 
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 25px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  color: #174B35;
-}
+  
 
 .logo {
   display: flex;
@@ -333,7 +326,7 @@ footer p {
     <div>Ja<span>Farm</span></div>
   </a>
 
-  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">
+ <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation" aria-expanded="false">
     ☰
   </button>
 
@@ -428,17 +421,18 @@ footer p {
     </div>
 
     <div class="content-card">
-      <h3>Livestock Development</h3>
+<h3>Livestock Development</h3>
+<p>
+  Developing responsible livestock activities involving pigs,
+  goats, poultry, and rabbits, with a focus on animal welfare,
+  sustainable feeding systems, local food production, and
+  integrated farm management.
+</p>
+</div>     
+<div class="content-card">
+  <h3>Aquaculture</h3>
       <p>
-        Planning responsible livestock activities involving pigs,
-        goats, poultry, and rabbits, with attention to animal welfare,
-        nutrition, and farm management.
-      </p>
-    </div>
-
-    <div class="content-card">
-      <h3>Aquaculture</h3>
-      <p>
+        
         Developing a vision for fish farming that can complement
         crop and livestock production while supporting local
         food availability.
@@ -514,10 +508,11 @@ footer p {
       </h3>
 
       <p>
-        JaFarm's founder brings an academic background in
-        Sustainability and Environmental Science, with a focus
-        on Agriculture, from Florida International University.
-      </p>
+        JaFarm's founder holds a Bachelor's degree in Sustainability
+        and the Environment from Florida International University,
+        with a focus on Agriculture.
+     </p>
+      
       <br>
       <p>
         He is also pursuing graduate studies in Public Relations
@@ -568,7 +563,13 @@ footer p {
 
 <script>
 function toggleMenu() {
-  document.getElementById("mainNav").classList.toggle("open");
+  const nav = document.getElementById("mainNav");
+  const button = document.querySelector(".menu-toggle");
+
+  nav.classList.toggle("open");
+
+  const isOpen = nav.classList.contains("open");
+  button.setAttribute("aria-expanded", isOpen);
 }
 </script>
 
