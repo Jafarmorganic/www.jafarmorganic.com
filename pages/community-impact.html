@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="JaFarm LLC supports environmental education, youth and women empowerment, food security, and sustainable community development in Haiti.">
+<title>Community Impact | JaFarm LLC</title>
+<style>
+:root {
+  --forest:#174B35;
+  --green:#39764B;
+  --leaf:#83A94B;
+  --gold:#D6A84F;
+  --cream:#F7F6F0;
+  --text:#29352F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.7;background:var(--cream)}
+a{text-decoration:none}
+header{background:white;padding:12px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;position:sticky;top:0;z-index:1000;box-shadow:0 2px 12px rgba(0,0,0,.09)}
+.brand{display:flex;align-items:center;gap:10px;color:var(--forest);font-size:25px;font-weight:bold;white-space:nowrap}
+.brand img{width:53px;height:53px;object-fit:contain}
+.brand span{color:var(--gold)}
+nav{display:flex;align-items:center;gap:15px}
+nav a{color:var(--forest);font-size:13px;font-weight:600}
+nav a:hover{color:var(--gold)}
+.languages{display:flex;gap:10px;align-items:center}
+.menu-toggle{display:none;background:var(--forest);color:white;border:0;border-radius:5px;padding:9px 13px;font-size:20px;cursor:pointer}
+.hero {
+  min-height:0;
+  aspect-ratio:5 / 3;
+  padding:60px 8%;
+  display:flex;
+  align-items:center;
+  background:
+    linear-gradient(rgba(10,35,20,.10),rgba(10,35,20,.10)),
+    url("../jafarm-home-banner.png") center center / 100% 100% no-repeat;
+  background-color:#174B35;
+  color:white;
+}
+.hero h1{font-size:clamp(34px,5vw,55px);line-height:1.2;margin-bottom:15px}
+.hero p{font-size:18px;max-width:720px}
+section{padding:65px 8%}
+.section-title{text-align:center;color:var(--forest);font-size:clamp(27px,4vw,38px);margin-bottom:18px}
+.intro{background:white;text-align:center}
+.intro p{max-width:900px;margin:15px auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:35px}
+.card{background:white;padding:27px;border-radius:9px;border-bottom:4px solid var(--leaf);box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.card h3{color:var(--forest);margin-bottom:10px}
+.card .symbol{font-size:34px;margin-bottom:10px}
+.vision{background:#EAEFE6;text-align:center}
+.vision p{max-width:850px;margin:15px auto}
+.contact{background:var(--forest);color:white;text-align:center}
+.contact h2{color:white}
+.contact a{display:inline-block;margin-top:20px;padding:12px 24px;background:var(--gold);color:#243629;border-radius:5px;font-weight:bold}
+footer{background:#102F23;color:white;padding:35px 7%;text-align:center}
+footer p{font-size:14px;margin:8px}
+footer a{color:#E8C36F}
+@media(max-width:1050px){nav{gap:9px}nav a{font-size:11px}}
+@media(max-width:850px){
+header{flex-wrap:wrap}
+.menu-toggle{display:block}
+nav{display:none;flex-direction:column;align-items:flex-start;width:100%;gap:0}
+nav.open{display:flex}
+nav a{width:100%;padding:11px 5px;border-top:1px solid #eee;font-size:15px}
+.languages{margin-left:auto}
+.grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:550px){
+.brand{font-size:20px}
+.brand img{width:43px;height:43px}
+.grid{grid-template-columns:1fr}
+section{padding:50px 6%}
+.hero{min-height:300px;padding:55px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<a class="brand" href="../index.html">
+<img src="../JaFarm%20Logo%20Website%20%26%20Presentation.png" alt="JaFarm logo">
+<div>JaFarm<span> LLC</span></div>
+</a>
+<button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav id="mainNav">
+<a href="../index.html">Home</a>
+<a href="about.html">About</a>
+<a href="sustainable-agriculture.html">Agriculture</a>
+<a href="livestock-aquaculture.html">Livestock</a>
+<a href="integrated-farm-solutions.html">Solutions</a>
+<a href="community-impact.html">Community</a>
+<a href="our-land.html">Our Land</a>
+<a href="founder-partnerships-contact.html">Contact</a>
+</nav>
+<div class="languages">
+<a href="../index.html" aria-label="English"><img src="../us-flag.png" alt="English" width="32" height="22"></a>
+<a href="../index-fr.html" aria-label="Français"><img src="../fr-flag.png" alt="Français" width="32" height="22"></a>
+</div>
+</header>
+
+<main>
+<div class="hero">
+<div>
+<h1>Community Impact</h1>
+<p>Empowering communities through environmental education, sustainable agriculture, local opportunities, and responsible development in Haiti.</p>
+</div>
+</div>
+
+<section class="intro">
+<h2 class="section-title">Growing Stronger Communities Together</h2>
+<p>JaFarm LLC believes that sustainable agriculture and environmental stewardship can contribute to stronger, healthier communities. Our vision in Anse d'Hainault, Grand'Anse, Haiti, goes beyond agricultural production: it includes education, participation, opportunity, and long-term community development.</p>
+<p>We aim to build meaningful partnerships that connect local knowledge, practical learning, and responsible use of natural resources.</p>
+</section>
+
+<section>
+<h2 class="section-title">Our Community Priorities</h2>
+<div class="grid">
+<div class="card">
+<div class="symbol">📚</div>
+<h3>Environmental Education</h3>
+<p>Promoting awareness of environmental protection, waste management, soil conservation, and sustainable use of natural resources.</p>
+</div>
+<div class="card">
+<div class="symbol">👩🏽‍🌾</div>
+<h3>Women Empowerment</h3>
+<p>Encouraging women's participation in agriculture, entrepreneurship, skills development, and community initiatives.</p>
+</div>
+<div class="card">
+<div class="symbol">🌱</div>
+<h3>Youth Development</h3>
+<p>Creating opportunities for young people to explore agriculture, environmental stewardship, practical skills, and responsible leadership.</p>
+</div>
+<div class="card">
+<div class="symbol">🎓</div>
+<h3>Student Field Trips</h3>
+<p>Developing opportunities for students to experience practical agricultural activities and learn about ecosystems, food production, and sustainability.</p>
+</div>
+<div class="card">
+<div class="symbol">🤝</div>
+<h3>Local Employment</h3>
+<p>Working toward meaningful local jobs and skills-building opportunities as JaFarm's agricultural activities develop.</p>
+</div>
+<div class="card">
+<div class="symbol">🥬</div>
+<h3>Food Security</h3>
+<p>Supporting stronger local food systems through responsible crop production, livestock development, and agricultural education.</p>
+</div>
+</div>
+</section>
+
+<section class="vision">
+<h2 class="section-title">Environmental Stewardship in Action</h2>
+<p>JaFarm's vision includes promoting responsible solid waste management, composting, protection of land and water resources, and greater environmental awareness.</p>
+<p>We believe that lasting progress comes from community participation, education, and practical solutions adapted to local needs.</p>
+</section>
+
+<section>
+<h2 class="section-title">Partnerships for Lasting Progress</h2>
+<div class="grid">
+<div class="card">
+<h3>Educational Institutions</h3>
+<p>Building relationships with schools, educators, and learning organizations to support environmental and agricultural education.</p>
+</div>
+<div class="card">
+<h3>Community Organizations</h3>
+<p>Working with local associations and community leaders to identify needs and develop collaborative initiatives.</p>
+</div>
+<div class="card">
+<h3>Development Partners</h3>
+<p>Welcoming donors, agricultural specialists, NGOs, and responsible businesses interested in supporting sustainable development.</p>
+</div>
+</div>
+</section>
+
+<section class="contact">
+<h2 class="section-title">Let's Create Positive Change Together</h2>
+<p>Join JaFarm in building a greener, stronger, and more prosperous future for communities in Haiti.</p>
+<a href="mailto:info@jafarmorganic.com">Partner With JaFarm</a>
+</section>
+</main>
+
+<footer>
+<div class="brand" style="justify-content:center;color:white">JaFarm LLC</div>
+<p>Community Empowerment | Environmental Education | Sustainable Development</p>
+<p>Anse d'Hainault, Grand'Anse, Haiti</p>
+<p>Email: <a href="mailto:info@jafarmorganic.com">info@jafarmorganic.com</a></p>
+<p>© 2026 JaFarm LLC. All Rights Reserved.</p>
+</footer>
+
+<script>
+function toggleMenu(){
+const nav=document.getElementById("mainNav");
+const button=document.querySelector(".menu-toggle");
+nav.classList.toggle("open");
+button.setAttribute("aria-expanded",nav.classList.contains("open"));
+}
+</script>
+</body>
+</html>
