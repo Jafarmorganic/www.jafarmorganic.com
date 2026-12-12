@@ -1,0 +1,527 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Meet the founder of JaFarm LLC, discover our mission, and explore opportunities to support sustainable agriculture and community development in Haiti.">
+
+<title>Founder, Partnerships & Contact | JaFarm LLC</title>
+
+<style>
+:root {
+  --forest:#174B35;
+  --green:#39764B;
+  --leaf:#83A94B;
+  --gold:#D6A84F;
+  --cream:#F7F6F0;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body {
+  font-family:Arial,sans-serif;
+  line-height:1.7;
+  color:#333;
+  background:var(--cream);
+}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 5%;
+  box-shadow:0 2px 8px rgba(0,0,0,.10);
+  flex-wrap:wrap;
+}
+
+.logo {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--forest);
+  font-size:20px;
+  font-weight:bold;
+}
+
+.logo img {
+  width:53px;
+  height:53px;
+  object-fit:contain;
+}
+
+.logo span {
+  color:var(--gold);
+}
+
+nav {
+  display:flex;
+  align-items:center;
+  gap:14px;
+  flex-wrap:wrap;
+}
+
+nav a {
+  text-decoration:none;
+  color:var(--forest);
+  font-size:14px;
+  font-weight:bold;
+}
+
+nav a:hover {
+  color:var(--leaf);
+}
+
+.language {
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.language img {
+  width:27px;
+  height:19px;
+  object-fit:cover;
+  border:1px solid #ddd;
+}
+
+.menu-toggle {
+  display:none;
+  background:var(--forest);
+  color:white;
+  border:none;
+  padding:9px 13px;
+  border-radius:5px;
+  cursor:pointer;
+  font-size:18px;
+}
+
+.hero {
+  min-height:0;
+  aspect-ratio:5 / 3;
+  padding:60px 8%;
+  display:flex;
+  align-items:center;
+  background:
+    linear-gradient(rgba(10,35,20,.10),rgba(10,35,20,.10)),
+    url("../jafarm-home-banner.png") center center / 100% 100% no-repeat;
+  background-color:var(--forest);
+  color:white;
+}
+
+.hero-content {
+  max-width:750px;
+}
+
+.hero h1 {
+  font-size:clamp(34px,5vw,55px);
+  line-height:1.2;
+  margin-bottom:15px;
+}
+
+.hero p {
+  font-size:18px;
+  max-width:680px;
+}
+
+section {
+  padding:55px 8%;
+}
+
+.section-title {
+  color:var(--forest);
+  font-size:30px;
+  margin-bottom:18px;
+}
+
+.intro {
+  max-width:950px;
+  margin:auto;
+  text-align:center;
+}
+
+.intro p {
+  font-size:17px;
+}
+
+.content-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:22px;
+  margin-top:30px;
+}
+
+.content-card {
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 3px 12px rgba(0,0,0,.07);
+  border-top:4px solid var(--leaf);
+}
+
+.content-card h3 {
+  color:var(--forest);
+  margin-bottom:12px;
+  font-size:21px;
+}
+
+.content-card p {
+  font-size:15px;
+}
+
+.founder {
+  background:white;
+}
+
+.founder-content {
+  max-width:950px;
+  margin:auto;
+}
+
+.founder-content p {
+  margin-bottom:15px;
+}
+
+.mission {
+  background:#EAF0E5;
+  text-align:center;
+}
+
+.mission p {
+  max-width:900px;
+  margin:auto;
+  font-size:17px;
+}
+
+.cta {
+  background:var(--forest);
+  color:white;
+  text-align:center;
+}
+
+.cta h2 {
+  color:white;
+  margin-bottom:15px;
+}
+
+.cta p {
+  max-width:800px;
+  margin:0 auto 22px;
+}
+
+.cta a {
+  display:inline-block;
+  background:var(--gold);
+  color:#173D2B;
+  padding:12px 24px;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.contact {
+  text-align:center;
+}
+
+.contact p {
+  margin:10px 0;
+}
+
+.contact a {
+  color:var(--green);
+  font-weight:bold;
+  text-decoration:none;
+}
+
+footer {
+  background:#102F23;
+  color:white;
+  text-align:center;
+  padding:22px 10px;
+  font-size:14px;
+}
+
+@media(max-width:900px) {
+  header {
+    padding:10px 4%;
+  }
+
+  nav {
+    gap:9px;
+  }
+
+  nav a {
+    font-size:12px;
+  }
+}
+
+@media(max-width:700px) {
+  header {
+    justify-content:space-between;
+  }
+
+  .menu-toggle {
+    display:block;
+  }
+
+  nav {
+    display:none;
+    width:100%;
+    flex-direction:column;
+    align-items:flex-start;
+    padding:15px 0;
+  }
+
+  nav.active {
+    display:flex;
+  }
+
+  nav a {
+    font-size:15px;
+    padding:5px 0;
+  }
+
+  .hero {
+    min-height:300px;
+    padding:55px 7%;
+  }
+
+  .hero h1 {
+    font-size:34px;
+  }
+
+  .hero p {
+    font-size:16px;
+  }
+
+  section {
+    padding:42px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="../JaFarm%20Logo%20Website%20%26%20Presentation.png" alt="JaFarm Logo">
+    <div>JaFarm <span>LLC</span></div>
+  </div>
+
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+  <nav id="mainNav">
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="sustainable-agriculture.html">Agriculture</a>
+    <a href="livestock-aquaculture.html">Livestock</a>
+    <a href="integrated-farm-solutions.html">Farm Solutions</a>
+    <a href="community-impact.html">Community Impact</a>
+    <a href="our-land.html">Our Land</a>
+    <a href="founder-partnerships-contact.html">Contact</a>
+
+    <div class="language">
+      <a href="../index.html" aria-label="English">
+        <img src="../us-flag.png" alt="English">
+      </a>
+      <a href="../index-fr.html" aria-label="Français">
+        <img src="../fr-flag.png" alt="Français">
+      </a>
+    </div>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>Founder, Partnerships & Contact</h1>
+    <p>
+      Connecting knowledge, partnerships, and community action
+      to advance sustainable agriculture and environmental
+      development in Haiti.
+    </p>
+  </div>
+</div>
+
+<section class="founder">
+  <div class="founder-content">
+    <h2 class="section-title">Meet the Founder</h2>
+
+    <p>
+      JaFarm LLC was founded by Jassaint Denis, an environmental
+      science and sustainability professional committed to
+      advancing responsible agriculture, environmental
+      stewardship, and community development, particularly
+      in Haiti.
+    </p>
+
+    <p>
+      Jassaint holds a Bachelor's degree in Sustainability and
+      Environmental Science from Florida International University
+      (FIU), with an academic focus on agriculture. His educational
+      background has strengthened his interest in sustainable
+      food systems, environmental protection, and practical
+      solutions to community challenges.
+    </p>
+
+    <p>
+      He is completing a Master's degree in Public Relations
+      at Full Sail University. This work further develops his
+      knowledge of communication, community engagement,
+      strategic outreach, and partnership development.
+    </p>
+
+    <p>
+      In 2023, he completed an internship with the National
+      Tropical Botanical Garden in Hawaii, contributing to
+      experiences in plant propagation, botany, ethnobotany,
+      native plant conservation, restoration ecology, and mapping.
+      This experience strengthened his appreciation for the
+      connection between biodiversity, conservation, and
+      sustainable land management.
+    </p>
+
+    <p>
+      His commitment to environmental stewardship is also rooted
+      in his hometown of Anse d'Hainault, Haiti, where he has
+      advocated for environmental awareness and community action
+      in response to challenges such as solid waste management,
+      flooding, drainage, and environmental degradation.
+    </p>
+  </div>
+</section>
+
+<section class="mission">
+  <h2 class="section-title">The JaFarm Mission</h2>
+
+  <p>
+    To lead sustainable environmental initiatives that empower
+    communities, particularly in Haiti, through education,
+    advocacy, and responsible agricultural practices—while
+    integrating ethical and spiritual values to inspire positive
+    change and long-term development.
+  </p>
+</section>
+
+<section>
+  <h2 class="section-title">Building Partnerships for Impact</h2>
+
+  <p>
+    JaFarm welcomes collaboration with individuals and
+    organizations who share a commitment to sustainable
+    agriculture, food security, environmental protection,
+    and inclusive community development.
+  </p>
+
+  <div class="content-grid">
+
+    <div class="content-card">
+      <h3>Donors and Supporters</h3>
+      <p>
+        Individuals and organizations can help advance JaFarm's
+        development through financial contributions, equipment,
+        materials, and other forms of support.
+      </p>
+    </div>
+
+    <div class="content-card">
+      <h3>Agricultural Partners</h3>
+      <p>
+        Agricultural professionals, producers, researchers,
+        and technical experts can contribute knowledge,
+        practical guidance, and innovative solutions.
+      </p>
+    </div>
+
+    <div class="content-card">
+      <h3>Educational Institutions</h3>
+      <p>
+        Schools, universities, and training institutions can
+        collaborate on agricultural education, field visits,
+        research, and youth development opportunities.
+      </p>
+    </div>
+
+    <div class="content-card">
+      <h3>Development Organizations</h3>
+      <p>
+        NGOs, foundations, community organizations, and
+        development partners can explore opportunities to
+        support local capacity building and sustainable
+        community initiatives.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Be Part of the JaFarm Vision</h2>
+
+  <p>
+    JaFarm LLC is in development, working toward an integrated
+    agricultural project in Anse d'Hainault, Grand'Anse, Haiti.
+    Your partnership can help build the foundation for future
+    agricultural production, environmental education,
+    local employment, and community opportunity.
+  </p>
+
+  <a href="mailto:info@jafarmorganic.com?subject=JaFarm%20Partnership%20Inquiry">
+    Explore Partnership Opportunities
+  </a>
+</section>
+
+<section class="contact">
+  <h2 class="section-title">Contact JaFarm</h2>
+
+  <p>
+    For partnership inquiries, collaboration, donations,
+    or additional information:
+  </p>
+
+  <p>
+    Email:
+    <a href="mailto:info@jafarmorganic.com">
+      info@jafarmorganic.com
+    </a>
+  </p>
+
+  <p>
+    Website:
+    <a href="https://www.jafarmorganic.com">
+      www.jafarmorganic.com
+    </a>
+  </p>
+
+  <p>Anse d'Hainault, Grand'Anse, Haiti</p>
+</section>
+
+<footer>
+  <p>© 2026 JaFarm LLC. All Rights Reserved.</p>
+  <p>Anse d'Hainault, Grand'Anse, Haiti | info@jafarmorganic.com</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  const nav = document.getElementById("mainNav");
+  const button = document.querySelector(".menu-toggle");
+
+  nav.classList.toggle("active");
+
+  button.setAttribute(
+    "aria-expanded",
+    nav.classList.contains("active")
+  );
+}
+</script>
+
+</body>
+</html>
