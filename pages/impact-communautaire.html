@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="JaFarm LLC soutient l'éducation environnementale, l'autonomisation des femmes et des jeunes, la sécurité alimentaire et le développement communautaire durable en Haïti.">
+<title>Impact communautaire | JaFarm LLC</title>
+
+<style>
+:root {
+  --forest:#174B35;
+  --green:#39764B;
+  --leaf:#83A94B;
+  --gold:#D6A84F;
+  --cream:#F7F6F0;
+  --text:#29352F;
+}
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  line-height:1.7;
+  background:var(--cream);
+}
+a {
+  text-decoration:none;
+}
+header {
+  background:white;
+  padding:12px 5%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  box-shadow:0 2px 12px rgba(0,0,0,.09);
+}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--forest);
+  font-size:25px;
+  font-weight:bold;
+  white-space:nowrap;
+}
+.brand img {
+  width:53px;
+  height:53px;
+  object-fit:contain;
+}
+.brand span {
+  color:var(--gold);
+}
+nav {
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+nav a {
+  color:var(--forest);
+  font-size:13px;
+  font-weight:600;
+}
+nav a:hover {
+  color:var(--gold);
+}
+.languages {
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+.languages img {
+  display:block;
+  width:32px;
+  height:22px;
+  object-fit:cover;
+}
+.menu-toggle {
+  display:none;
+  background:var(--forest);
+  color:white;
+  border:0;
+  border-radius:5px;
+  padding:9px 13px;
+  font-size:20px;
+  cursor:pointer;
+}
+.hero {
+  min-height:0;
+  aspect-ratio:5 / 3;
+  padding:60px 8%;
+  display:flex;
+  align-items:center;
+  background:
+    linear-gradient(rgba(10,35,20,.10),rgba(10,35,20,.10)),
+    url("../jafarm-home-banner.png") center center / 100% 100% no-repeat;
+  background-color:#174B35;
+  color:white;
+}
+.hero h1 {
+  font-size:clamp(34px,5vw,55px);
+  line-height:1.2;
+  margin-bottom:15px;
+}
+.hero p {
+  font-size:18px;
+  max-width:720px;
+}
+section {
+  padding:65px 8%;
+}
+.section-title {
+  text-align:center;
+  color:var(--forest);
+  font-size:clamp(27px,4vw,38px);
+  margin-bottom:18px;
+}
+.intro {
+  background:white;
+  text-align:center;
+}
+.intro p {
+  max-width:900px;
+  margin:15px auto;
+}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+  margin-top:35px;
+}
+.card {
+  background:white;
+  padding:27px;
+  border-radius:9px;
+  border-bottom:4px solid var(--leaf);
+  box-shadow:0 4px 16px rgba(0,0,0,.06);
+}
+.card h3 {
+  color:var(--forest);
+  margin-bottom:10px;
+}
+.card .symbol {
+  font-size:34px;
+  margin-bottom:10px;
+}
+.vision {
+  background:#EAEFE6;
+  text-align:center;
+}
+.vision p {
+  max-width:850px;
+  margin:15px auto;
+}
+.contact {
+  background:var(--forest);
+  color:white;
+  text-align:center;
+}
+.contact h2 {
+  color:white;
+}
+.contact a {
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 24px;
+  background:var(--gold);
+  color:#243629;
+  border-radius:5px;
+  font-weight:bold;
+}
+.contact a:hover {
+  background:#e8c36f;
+}
+footer {
+  background:#102F23;
+  color:white;
+  padding:35px 7%;
+  text-align:center;
+}
+footer p {
+  font-size:14px;
+  margin:8px;
+}
+footer a {
+  color:#E8C36F;
+}
+@media(max-width:1050px) {
+  nav {
+    gap:9px;
+  }
+  nav a {
+    font-size:11px;
+  }
+}
+@media(max-width:850px) {
+  header {
+    flex-wrap:wrap;
+  }
+  .menu-toggle {
+    display:block;
+  }
+  nav {
+    display:none;
+    flex-direction:column;
+    align-items:flex-start;
+    width:100%;
+    gap:0;
+  }
+  nav.open {
+    display:flex;
+  }
+  nav a {
+    width:100%;
+    padding:11px 5px;
+    border-top:1px solid #eee;
+    font-size:15px;
+  }
+  .languages {
+    margin-left:auto;
+  }
+  .grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+@media(max-width:550px) {
+  .brand {
+    font-size:20px;
+  }
+  .brand img {
+    width:43px;
+    height:43px;
+  }
+  .grid {
+    grid-template-columns:1fr;
+  }
+  section {
+    padding:50px 6%;
+  }
+  .hero {
+    min-height:300px;
+    padding:55px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="brand" href="../index-fr.html">
+    <img src="../JaFarm%20Logo%20Website%20%26%20Presentation.png" alt="Logo JaFarm">
+    <div>JaFarm<span> LLC</span></div>
+  </a>
+
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+  <nav id="mainNav">
+    <a href="../index-fr.html">Accueil</a>
+    <a href="a-propos.html">À propos</a>
+    <a href="agriculture-durable.html">Agriculture</a>
+    <a href="elevage-aquaculture.html">Élevage</a>
+    <a href="solutions-agricoles-integrees.html">Solutions</a>
+    <a href="impact-communautaire.html">Communauté</a>
+    <a href="notre-terrain.html">Notre terrain</a>
+    <a href="fondateur-partenariats-contact.html">Contact</a>
+  </nav>
+
+  <div class="languages">
+    <a href="community-impact.html" aria-label="English">
+      <img src="../us-flag.png" alt="English">
+    </a>
+    <a href="impact-communautaire.html" aria-label="Français">
+      <img src="../fr-flag.png" alt="Français">
+    </a>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div>
+    <h1>Impact communautaire</h1>
+    <p>
+      Renforcer les communautés grâce à l'éducation environnementale,
+      à l'agriculture durable, aux possibilités locales et au
+      développement responsable en Haïti.
+    </p>
+  </div>
+</div>
+
+<section class="intro">
+  <h2 class="section-title">Ensemble, bâtissons des communautés plus fortes</h2>
+  <p>
+    JaFarm LLC croit que l'agriculture durable et la responsabilité
+    environnementale peuvent contribuer à bâtir des communautés
+    plus fortes et en meilleure santé. Notre vision à Anse d'Hainault,
+    dans la Grand'Anse, en Haïti, va au-delà de la production agricole :
+    elle comprend l'éducation, la participation, les possibilités
+    économiques et le développement communautaire à long terme.
+  </p>
+  <p>
+    Nous souhaitons établir des partenariats significatifs qui
+    mettent en relation les connaissances locales, l'apprentissage
+    pratique et l'utilisation responsable des ressources naturelles.
+  </p>
+</section>
+
+<section>
+  <h2 class="section-title">Nos priorités communautaires</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="symbol">📚</div>
+      <h3>Éducation environnementale</h3>
+      <p>
+        Promouvoir la sensibilisation à la protection de
+        l'environnement, à la gestion des déchets, à la conservation
+        des sols et à l'utilisation durable des ressources naturelles.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">👩🏽‍🌾</div>
+      <h3>Autonomisation des femmes</h3>
+      <p>
+        Encourager la participation des femmes dans l'agriculture,
+        l'entrepreneuriat, le développement des compétences et
+        les initiatives communautaires.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🌱</div>
+      <h3>Développement des jeunes</h3>
+      <p>
+        Créer des possibilités permettant aux jeunes de découvrir
+        l'agriculture, la responsabilité environnementale, les
+        compétences pratiques et le leadership responsable.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎓</div>
+      <h3>Visites éducatives pour les élèves</h3>
+      <p>
+        Développer des occasions pour les élèves de participer
+        à des activités agricoles pratiques et d'apprendre
+        sur les écosystèmes, la production alimentaire et
+        le développement durable.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🤝</div>
+      <h3>Emploi local</h3>
+      <p>
+        Travailler à la création d'emplois locaux significatifs
+        et de possibilités de formation professionnelle au fur
+        et à mesure du développement des activités agricoles de JaFarm.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🥬</div>
+      <h3>Sécurité alimentaire</h3>
+      <p>
+        Soutenir des systèmes alimentaires locaux plus solides
+        grâce à une production végétale responsable, au
+        développement de l'élevage et à l'éducation agricole.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="vision">
+  <h2 class="section-title">La responsabilité environnementale en action</h2>
+  <p>
+    La vision de JaFarm comprend la promotion d'une gestion
+    responsable des déchets solides, du compostage, de la
+    protection des ressources terrestres et hydriques ainsi
+    que d'une plus grande sensibilisation environnementale.
+  </p>
+  <p>
+    Nous croyons que les progrès durables reposent sur la
+    participation communautaire, l'éducation et des solutions
+    pratiques adaptées aux besoins locaux.
+  </p>
+</section>
+
+<section>
+  <h2 class="section-title">Des partenariats pour un progrès durable</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Établissements d'enseignement</h3>
+      <p>
+        Établir des relations avec les écoles, les enseignants
+        et les organisations éducatives afin de soutenir
+        l'éducation environnementale et agricole.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Organisations communautaires</h3>
+      <p>
+        Collaborer avec les associations locales et les
+        responsables communautaires pour identifier les
+        besoins et développer des initiatives communes.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Partenaires de développement</h3>
+      <p>
+        Accueillir les donateurs, les spécialistes agricoles,
+        les ONG et les entreprises responsables intéressés
+        à soutenir le développement durable.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact">
+  <h2 class="section-title">Ensemble, créons un changement positif</h2>
+  <p>
+    Joignez-vous à JaFarm pour contribuer à bâtir un avenir
+    plus vert, plus fort et plus prospère pour les communautés
+    en Haïti.
+  </p>
+  <a href="mailto:info@jafarmorganic.com">Devenir partenaire de JaFarm</a>
+</section>
+
+</main>
+
+<footer>
+  <div class="brand" style="justify-content:center;color:white">
+    JaFarm LLC
+  </div>
+  <p>Autonomisation communautaire | Éducation environnementale | Développement durable</p>
+  <p>Anse d'Hainault, Grand'Anse, Haïti</p>
+  <p>Courriel : <a href="mailto:info@jafarmorganic.com">info@jafarmorganic.com</a></p>
+  <p>© 2026 JaFarm LLC. Tous droits réservés.</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  const nav = document.getElementById("mainNav");
+  const button = document.querySelector(".menu-toggle");
+  nav.classList.toggle("open");
+  button.setAttribute("aria-expanded", nav.classList.contains("open"));
+}
+</script>
+
+</body>
+</html>
