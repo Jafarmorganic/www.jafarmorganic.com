@@ -1,0 +1,604 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Support JaFarm LLC's initial two-acre agricultural development project in Anse d'Hainault, Haiti, through contributions, partnerships, and equipment support.">
+
+<title>Support JaFarm | JaFarm LLC</title>
+
+<style>
+:root {
+  --forest:#174B35;
+  --green:#39764B;
+  --leaf:#83A94B;
+  --gold:#D6A84F;
+  --cream:#F7F6F0;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body {
+  font-family:Arial,sans-serif;
+  line-height:1.7;
+  color:#333;
+  background:var(--cream);
+}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 5%;
+  box-shadow:0 2px 8px rgba(0,0,0,.10);
+  flex-wrap:wrap;
+}
+
+.logo {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--forest);
+  font-size:20px;
+  font-weight:bold;
+}
+
+.logo img {
+  width:53px;
+  height:53px;
+  object-fit:contain;
+}
+
+.logo span {
+  color:var(--gold);
+}
+
+nav {
+  display:flex;
+  align-items:center;
+  gap:14px;
+  flex-wrap:wrap;
+}
+
+nav a {
+  text-decoration:none;
+  color:var(--forest);
+  font-size:14px;
+  font-weight:bold;
+}
+
+nav a:hover {
+  color:var(--leaf);
+}
+
+nav a.current {
+  color:var(--green);
+  text-decoration:underline;
+  text-underline-offset:5px;
+}
+
+.language {
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.language img {
+  width:27px;
+  height:19px;
+  object-fit:cover;
+  border:1px solid #ddd;
+}
+
+.menu-toggle {
+  display:none;
+  background:var(--forest);
+  color:white;
+  border:none;
+  padding:9px 13px;
+  border-radius:5px;
+  cursor:pointer;
+  font-size:18px;
+}
+
+.hero {
+  min-height:0;
+  aspect-ratio:5 / 3;
+  padding:60px 8%;
+  display:flex;
+  align-items:center;
+  background:
+    linear-gradient(rgba(10,35,20,.18),rgba(10,35,20,.18)),
+    url("../jafarm-home-banner.png") center center / 100% 100% no-repeat;
+  background-color:var(--forest);
+  color:white;
+}
+
+.hero-content {
+  max-width:750px;
+}
+
+.hero h1 {
+  font-size:clamp(34px,5vw,55px);
+  line-height:1.2;
+  margin-bottom:15px;
+}
+
+.hero p {
+  font-size:18px;
+  max-width:680px;
+}
+
+section {
+  padding:55px 8%;
+}
+
+.section-title {
+  color:var(--forest);
+  font-size:30px;
+  margin-bottom:18px;
+}
+
+.intro {
+  max-width:950px;
+  margin:auto;
+  text-align:center;
+}
+
+.intro p {
+  font-size:17px;
+}
+
+.project {
+  background:white;
+}
+
+.project-content {
+  max-width:950px;
+  margin:auto;
+}
+
+.project-content p {
+  margin-bottom:15px;
+}
+
+.content-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:22px;
+  margin-top:30px;
+}
+
+.content-card {
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 3px 12px rgba(0,0,0,.07);
+  border-top:4px solid var(--leaf);
+}
+
+.content-card h3 {
+  color:var(--forest);
+  margin-bottom:12px;
+  font-size:21px;
+}
+
+.content-card p {
+  font-size:15px;
+  margin-bottom:15px;
+}
+
+.payment-section {
+  background:#EAF0E5;
+}
+
+.payment-card {
+  background:white;
+  padding:27px;
+  border-radius:10px;
+  box-shadow:0 3px 12px rgba(0,0,0,.07);
+  border-top:4px solid var(--leaf);
+}
+
+.payment-card h3 {
+  color:var(--forest);
+  font-size:22px;
+  margin-bottom:12px;
+}
+
+.payment-card p {
+  margin-bottom:15px;
+  font-size:15px;
+}
+
+.payment-button {
+  display:inline-block;
+  background:var(--forest);
+  color:white;
+  padding:11px 21px;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.payment-button:hover {
+  background:var(--green);
+}
+
+.payment-button.gold {
+  background:var(--gold);
+  color:#173D2B;
+}
+
+.payment-button.gold:hover {
+  background:#c99b3e;
+}
+
+.zelle-number {
+  display:inline-block;
+  color:var(--forest);
+  font-size:20px;
+  font-weight:bold;
+  margin:5px 0 15px;
+}
+
+.note {
+  background:#fff8e8;
+  border-left:4px solid var(--gold);
+  padding:18px 20px;
+  margin-top:25px;
+  border-radius:5px;
+  font-size:14px;
+}
+
+.partnership {
+  text-align:center;
+}
+
+.partnership p {
+  max-width:850px;
+  margin:0 auto 20px;
+}
+
+.partnership a {
+  color:var(--green);
+  font-weight:bold;
+  text-decoration:none;
+}
+
+.contact {
+  text-align:center;
+}
+
+.contact p {
+  margin:10px 0;
+}
+
+.contact a {
+  color:var(--green);
+  font-weight:bold;
+  text-decoration:none;
+}
+
+footer {
+  background:#102F23;
+  color:white;
+  text-align:center;
+  padding:22px 10px;
+  font-size:14px;
+}
+
+@media(max-width:900px) {
+  header {
+    padding:10px 4%;
+  }
+
+  nav {
+    gap:9px;
+  }
+
+  nav a {
+    font-size:12px;
+  }
+}
+
+@media(max-width:700px) {
+  header {
+    justify-content:space-between;
+  }
+
+  .menu-toggle {
+    display:block;
+  }
+
+  nav {
+    display:none;
+    width:100%;
+    flex-direction:column;
+    align-items:flex-start;
+    padding:15px 0;
+  }
+
+  nav.active {
+    display:flex;
+  }
+
+  nav a {
+    font-size:15px;
+    padding:5px 0;
+  }
+
+  .hero {
+    min-height:300px;
+    padding:55px 7%;
+    aspect-ratio:auto;
+    background-size:contain;
+  }
+
+  .hero h1 {
+    font-size:34px;
+  }
+
+  .hero p {
+    font-size:16px;
+  }
+
+  section {
+    padding:42px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="../JaFarm%20Logo%20Website%20%26%20Presentation.png" alt="JaFarm Logo">
+    <div>JaFarm <span>LLC</span></div>
+  </div>
+
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+  <nav id="mainNav">
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="sustainable-agriculture.html">Agriculture</a>
+    <a href="livestock-aquaculture.html">Livestock</a>
+    <a href="integrated-farm-solutions.html">Farm Solutions</a>
+    <a href="community-impact.html">Community Impact</a>
+    <a href="our-land.html">Our Land</a>
+    <a href="support-jafarm.html" class="current">Support JaFarm</a>
+    <a href="founder-partnerships-contact.html">Contact</a>
+
+    <div class="language">
+      <a href="../index.html" aria-label="English">
+        <img src="../us-flag.png" alt="English">
+      </a>
+      <a href="../index-fr.html" aria-label="Français">
+        <img src="../fr-flag.png" alt="Français">
+      </a>
+    </div>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>Support JaFarm</h1>
+    <p>
+      Help build a foundation for sustainable agriculture,
+      food security, environmental education, and community
+      development in Anse d'Hainault, Haiti.
+    </p>
+  </div>
+</div>
+
+<section class="project">
+  <div class="project-content">
+    <h2 class="section-title">Support Our Initial Farm Development</h2>
+
+    <p>
+      JaFarm LLC is developing an integrated agricultural project
+      on an initial two-acre site in Anse d'Hainault, Grand'Anse,
+      Haiti. Our goal is to establish a productive and sustainable
+      farm that can contribute to local food security, agricultural
+      learning, and economic opportunities.
+    </p>
+
+    <p>
+      Contributions to this initial project will help support
+      essential infrastructure and the first stages of agricultural
+      production.
+    </p>
+
+    <div class="content-grid">
+      <div class="content-card">
+        <h3>Water Access</h3>
+        <p>
+          Establishing a well and installing a submersible pump
+          to provide a dependable water source for the farm.
+        </p>
+      </div>
+
+      <div class="content-card">
+        <h3>Farm Protection</h3>
+        <p>
+          Installing perimeter fencing around the initial
+          two-acre property.
+        </p>
+      </div>
+
+      <div class="content-card">
+        <h3>Land Preparation</h3>
+        <p>
+          Preparing the land for agricultural activities
+          and future farm infrastructure.
+        </p>
+      </div>
+
+      <div class="content-card">
+        <h3>Seeds and Tools</h3>
+        <p>
+          Acquiring seeds and essential agricultural tools
+          to begin crop production.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="payment-section">
+  <div class="intro">
+    <h2 class="section-title">Choose How to Support JaFarm</h2>
+
+    <p>
+      Every contribution helps move this project forward.
+      Select one of the available ways to support JaFarm.
+    </p>
+  </div>
+
+  <div class="content-grid">
+
+    <div class="payment-card">
+      <h3>Contribute with Stripe</h3>
+
+      <p>
+        Make a contribution securely through JaFarm's
+        Stripe payment page. You can choose an amount
+        within the payment page's permitted limits.
+      </p>
+
+      <a class="payment-button gold"
+         href="https://donate.stripe.com/aFabJ0cur8vrbiDa9SdQQ00"
+         target="_blank"
+         rel="noopener noreferrer">
+        Contribute with Stripe
+      </a>
+    </div>
+
+    <div class="payment-card">
+      <h3>Contribute with Zelle</h3>
+
+      <p>
+        JaFarm accepts contributions through its
+        registered Zelle receiving number:
+      </p>
+
+      <div class="zelle-number">+1 786-202-7089</div>
+
+      <p>
+        Please include "JaFarm Farm Project" in the
+        payment memo so the contribution can be identified.
+      </p>
+
+      <a class="payment-button"
+         href="mailto:info@jafarmorganic.com?subject=JaFarm%20Zelle%20Contribution">
+        Contact JaFarm
+      </a>
+    </div>
+
+    <div class="payment-card">
+      <h3>Contribute with PayPal</h3>
+
+      <p>
+        Interested in supporting JaFarm through PayPal?
+        Contact us by email to request the official
+        JaFarm PayPal contribution link.
+      </p>
+
+      <a class="payment-button"
+         href="mailto:info@jafarmorganic.com?subject=JaFarm%20PayPal%20Contribution">
+        Request PayPal Link
+      </a>
+    </div>
+
+  </div>
+
+  <div class="note">
+    <strong>Important information:</strong>
+    JaFarm LLC is a business entity, not a registered
+    charitable nonprofit organization. Contributions
+    made to JaFarm through this page should not be
+    considered tax-deductible charitable donations.
+  </div>
+</section>
+
+<section class="partnership">
+  <h2 class="section-title">Partnerships and In-Kind Support</h2>
+
+  <p>
+    Financial contributions are not the only way to help.
+    JaFarm welcomes discussions with agricultural professionals,
+    educational institutions, development organizations,
+    businesses, and individuals interested in providing
+    equipment, materials, technical knowledge, sponsorship,
+    or other forms of collaboration.
+  </p>
+
+  <p>
+    Together, we can support agricultural development,
+    environmental education, local employment, and
+    opportunities for women and young people.
+  </p>
+
+  <a class="payment-button"
+     href="mailto:info@jafarmorganic.com?subject=JaFarm%20Partnership%20Inquiry">
+    Explore Partnership Opportunities
+  </a>
+</section>
+
+<section class="contact">
+  <h2 class="section-title">Contact JaFarm</h2>
+
+  <p>
+    Questions about contributions, partnerships,
+    or supporting the initial farm project?
+  </p>
+
+  <p>
+    Email:
+    <a href="mailto:info@jafarmorganic.com">
+      info@jafarmorganic.com
+    </a>
+  </p>
+
+  <p>
+    Website:
+    <a href="https://www.jafarmorganic.com">
+      www.jafarmorganic.com
+    </a>
+  </p>
+
+  <p>Anse d'Hainault, Grand'Anse, Haiti</p>
+</section>
+
+<footer>
+  <p>© 2026 JaFarm LLC. All Rights Reserved.</p>
+  <p>Anse d'Hainault, Grand'Anse, Haiti | info@jafarmorganic.com</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  const nav = document.getElementById("mainNav");
+  const button = document.querySelector(".menu-toggle");
+
+  nav.classList.toggle("active");
+
+  button.setAttribute(
+    "aria-expanded",
+    nav.classList.contains("active")
+  );
+}
+</script>
+
+</body>
+</html>
