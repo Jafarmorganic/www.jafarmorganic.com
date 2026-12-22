@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact JaFarm LLC for questions, information, agricultural collaborations, and community development opportunities in Haiti.">
+<title>Contact JaFarm | JaFarm LLC</title>
+
+<style>
+:root {
+  --forest:#174B35;
+  --green:#39764B;
+  --leaf:#83A94B;
+  --gold:#D6A84F;
+  --cream:#F7F6F0;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  color:#34443A;
+  background:var(--cream);
+  line-height:1.6;
+}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:#fff;
+  box-shadow:0 2px 8px rgba(0,0,0,.10);
+}
+
+.nav-container {
+  max-width:1200px;
+  margin:auto;
+  padding:10px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.logo img {
+  display:block;
+  width:165px;
+  max-height:75px;
+  object-fit:contain;
+}
+
+nav {
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+  gap:13px;
+}
+
+nav a {
+  color:var(--forest);
+  text-decoration:none;
+  font-size:13px;
+  font-weight:bold;
+  transition:color .2s;
+}
+
+nav a:hover,
+nav a.active {
+  color:var(--leaf);
+}
+
+.language-flags {
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.language-flags img {
+  width:27px;
+  height:19px;
+  object-fit:cover;
+  border:1px solid #ddd;
+}
+
+.menu-toggle {
+  display:none;
+  background:var(--forest);
+  color:white;
+  border:0;
+  padding:9px 13px;
+  border-radius:5px;
+  font-size:15px;
+  cursor:pointer;
+}
+
+.hero {
+  min-height:300px;
+  background:
+    linear-gradient(rgba(23,75,53,.35),rgba(23,75,53,.35)),
+    url("../jafarm-home-banner.png") center center / 100% 100% no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:45px 20px;
+}
+
+.hero-content {
+  max-width:850px;
+  color:white;
+}
+
+.hero h1 {
+  font-size:clamp(32px,5vw,48px);
+  margin:0 0 12px;
+}
+
+.hero p {
+  font-size:18px;
+  margin:0;
+}
+
+.container {
+  max-width:1050px;
+  margin:auto;
+  padding:55px 22px;
+}
+
+.section-heading {
+  text-align:center;
+  color:var(--forest);
+  margin-bottom:15px;
+  font-size:30px;
+}
+
+.intro {
+  max-width:780px;
+  margin:0 auto 35px;
+  text-align:center;
+  font-size:17px;
+}
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:25px;
+  margin-top:30px;
+}
+
+.contact-card {
+  background:white;
+  border-radius:12px;
+  padding:30px 25px;
+  text-align:center;
+  border-top:5px solid var(--leaf);
+  box-shadow:0 4px 14px rgba(0,0,0,.07);
+}
+
+.contact-card h3 {
+  color:var(--forest);
+  font-size:23px;
+  margin:8px 0;
+}
+
+.contact-card p {
+  margin:10px 0 20px;
+}
+
+.contact-icon {
+  font-size:38px;
+  margin-bottom:8px;
+}
+
+.contact-detail {
+  color:var(--forest);
+  font-weight:bold;
+  overflow-wrap:anywhere;
+}
+
+.action-button {
+  display:inline-block;
+  background:var(--forest);
+  color:white;
+  text-decoration:none;
+  padding:12px 23px;
+  border-radius:6px;
+  font-weight:bold;
+  margin-top:10px;
+  transition:background .2s;
+}
+
+.action-button:hover {
+  background:var(--green);
+}
+
+.secondary-section {
+  background:#fff;
+  text-align:center;
+  padding:45px 22px;
+}
+
+.secondary-section h2 {
+  color:var(--forest);
+  font-size:27px;
+}
+
+.secondary-section p {
+  max-width:750px;
+  margin:12px auto;
+}
+
+.note {
+  max-width:800px;
+  margin:35px auto 0;
+  padding:18px 22px;
+  background:#edf2e9;
+  border-left:4px solid var(--gold);
+  border-radius:5px;
+  text-align:left;
+}
+
+footer {
+  background:var(--forest);
+  color:white;
+  text-align:center;
+  padding:28px 20px;
+}
+
+footer a {
+  color:#f1d58f;
+  text-decoration:none;
+}
+
+footer p {
+  margin:6px 0;
+}
+
+@media(max-width:900px) {
+  .nav-container {
+    flex-wrap:wrap;
+  }
+
+  .menu-toggle {
+    display:block;
+  }
+
+  nav {
+    display:none;
+    width:100%;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:12px;
+    padding:12px 0;
+  }
+
+  nav.show {
+    display:flex;
+  }
+
+  nav a {
+    font-size:15px;
+  }
+
+  .language-flags {
+    margin-top:5px;
+  }
+}
+
+@media(max-width:650px) {
+  .contact-grid {
+    grid-template-columns:1fr;
+  }
+
+  .hero {
+    min-height:260px;
+    background-size:contain;
+    background-color:var(--forest);
+  }
+
+  .hero p {
+    font-size:16px;
+  }
+
+  .container {
+    padding:40px 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav-container">
+
+    <a class="logo" href="../index.html">
+      <img src="../JaFarm%20Logo%20Website%20%26%20Presentation.png" alt="JaFarm LLC Logo">
+    </a>
+
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation menu">
+      ☰ Menu
+    </button>
+
+    <nav id="mainNav">
+      <a href="../index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="sustainable-agriculture.html">Agriculture</a>
+      <a href="livestock-aquaculture.html">Livestock</a>
+      <a href="integrated-farm-solutions.html">Farm Solutions</a>
+      <a href="community-impact.html">Community Impact</a>
+      <a href="our-land.html">Our Land</a>
+      <a href="support-jafarm.html">Support JaFarm</a>
+      <a href="contact-jafarm.html" class="active">Contact</a>
+
+      <div class="language-flags">
+        <a href="../index.html" aria-label="English">
+          <img src="../us-flag.png" alt="English">
+        </a>
+        <a href="../index-fr.html" aria-label="Français">
+          <img src="../fr-flag.png" alt="Français">
+        </a>
+      </div>
+    </nav>
+
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Contact JaFarm</h1>
+    <p>Let's connect, exchange ideas, and work together toward a more sustainable agricultural future.</p>
+  </div>
+</section>
+
+<main>
+  <section class="container">
+
+    <h2 class="section-heading">We Would Love to Hear From You</h2>
+
+    <p class="intro">
+      Whether you have a question, want to learn more about JaFarm,
+      or are interested in collaborating with our initiative in Haiti,
+      we welcome your communication.
+    </p>
+
+    <div class="contact-grid">
+
+      <div class="contact-card">
+        <div class="contact-icon">✉️</div>
+        <h3>Email JaFarm</h3>
+        <p>
+          For general inquiries, project information, professional
+          communication, and collaboration proposals.
+        </p>
+        <p class="contact-detail">info@jafarmorganic.com</p>
+        <a class="action-button"
+           href="mailto:info@jafarmorganic.com?subject=Inquiry%20to%20JaFarm">
+          Send an Email
+        </a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">💬</div>
+        <h3>Text Message</h3>
+        <p>
+          Prefer sending a text message? Contact JaFarm directly
+          using our designated contact number.
+        </p>
+        <p class="contact-detail">+1 786-202-7089</p>
+        <a class="action-button"
+           href="sms:+17862027089?body=Hello%20JaFarm%2C%20I%20would%20like%20more%20information.">
+          Send a Text Message
+        </a>
+      </div>
+
+    </div>
+
+    <div class="note">
+      <strong>Before contacting us:</strong>
+      Please include your name and a brief explanation of your inquiry
+      so our team can better understand how to assist you.
+    </div>
+
+  </section>
+
+  <section class="secondary-section">
+    <h2>Interested in Working With JaFarm?</h2>
+
+    <p>
+      We welcome relationships with agricultural companies,
+      universities, researchers, professionals, farmers,
+      educational institutions, and organizations interested
+      in sustainable agriculture and community development.
+    </p>
+
+    <a class="action-button" href="partnership-opportunities.html">
+      Explore Partnership Opportunities
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  <p><strong>JaFarm LLC</strong></p>
+  <p>Building a sustainable agricultural future for Haiti.</p>
+  <p>
+    <a href="mailto:info@jafarmorganic.com">info@jafarmorganic.com</a>
+  </p>
+  <p><a href="../index.html">www.jafarmorganic.com</a></p>
+  <p>© 2026 JaFarm LLC. All rights reserved.</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("mainNav").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
