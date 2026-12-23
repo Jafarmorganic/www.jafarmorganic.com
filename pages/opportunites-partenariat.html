@@ -1,1 +1,679 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Découvrez les possibilités de partenariat avec JaFarm LLC : agriculture durable, stages internationaux, échanges professionnels, éducation et développement communautaire en Haïti.">
+
+<title>Possibilités de partenariat | JaFarm LLC</title>
+
+<style>
+:root {
+  --forest:#174B35;
+  --green:#39764B;
+  --leaf:#83A94B;
+  --gold:#D6A84F;
+  --cream:#F7F6F0;
+}
+
+* { box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
+
+body {
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  color:#34443A;
+  background:var(--cream);
+  line-height:1.6;
+}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:#fff;
+  box-shadow:0 2px 8px rgba(0,0,0,.10);
+}
+
+.nav-container {
+  max-width:1200px;
+  margin:auto;
+  padding:10px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.logo img {
+  display:block;
+  width:165px;
+  max-height:75px;
+  object-fit:contain;
+}
+
+nav {
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+  gap:13px;
+}
+
+nav a {
+  color:var(--forest);
+  text-decoration:none;
+  font-size:13px;
+  font-weight:bold;
+  transition:color .2s;
+}
+
+nav a:hover,
+nav a.active { color:var(--leaf); }
+
+.language-flags {
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.language-flags img {
+  width:27px;
+  height:19px;
+  object-fit:cover;
+  border:1px solid #ddd;
+}
+
+.menu-toggle {
+  display:none;
+  background:var(--forest);
+  color:white;
+  border:0;
+  padding:9px 13px;
+  border-radius:5px;
+  font-size:15px;
+  cursor:pointer;
+}
+
+.hero {
+  min-height:300px;
+  background:
+    linear-gradient(rgba(23,75,53,.35),rgba(23,75,53,.35)),
+    url("../jafarm-home-banner.png") center center / 100% 100% no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:45px 20px;
+}
+
+.hero-content {
+  max-width:900px;
+  color:white;
+}
+
+.hero h1 {
+  font-size:clamp(32px,5vw,48px);
+  margin:0 0 12px;
+}
+
+.hero p {
+  font-size:18px;
+  margin:0;
+}
+
+.container {
+  max-width:1100px;
+  margin:auto;
+  padding:55px 22px;
+}
+
+.section-heading {
+  text-align:center;
+  color:var(--forest);
+  margin-bottom:15px;
+  font-size:30px;
+}
+
+.intro {
+  max-width:850px;
+  margin:0 auto 35px;
+  text-align:center;
+  font-size:17px;
+}
+
+.section-intro {
+  max-width:850px;
+  margin:0 auto 30px;
+  text-align:center;
+}
+
+.partnership-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:25px;
+  margin-top:30px;
+}
+
+.partnership-card {
+  background:white;
+  border-radius:12px;
+  padding:28px 25px;
+  border-top:5px solid var(--leaf);
+  box-shadow:0 4px 14px rgba(0,0,0,.07);
+}
+
+.partnership-card h3 {
+  color:var(--forest);
+  font-size:22px;
+  margin:8px 0 12px;
+}
+
+.partnership-card p { margin:8px 0; }
+
+.partnership-card ul {
+  padding-left:21px;
+  margin:12px 0 0;
+}
+
+.partnership-card li { margin-bottom:7px; }
+
+.card-icon {
+  font-size:36px;
+  margin-bottom:5px;
+}
+
+.exchange-section {
+  background:#edf2e9;
+  padding:55px 22px;
+}
+
+.exchange-content {
+  max-width:1050px;
+  margin:auto;
+}
+
+.exchange-content h2 {
+  color:var(--forest);
+  font-size:30px;
+  text-align:center;
+  margin:0 0 18px;
+}
+
+.exchange-intro {
+  max-width:900px;
+  margin:0 auto 30px;
+  text-align:center;
+  font-size:17px;
+}
+
+.exchange-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:25px;
+}
+
+.exchange-card {
+  background:white;
+  border-radius:12px;
+  padding:28px;
+  border-left:5px solid var(--gold);
+  box-shadow:0 4px 12px rgba(0,0,0,.06);
+}
+
+.exchange-card h3 {
+  color:var(--forest);
+  font-size:21px;
+  margin:0 0 12px;
+}
+
+.exchange-card ul { padding-left:21px; }
+.exchange-card li { margin-bottom:8px; }
+
+.areas-section {
+  background:white;
+  padding:50px 22px;
+}
+
+.areas-content {
+  max-width:1000px;
+  margin:auto;
+}
+
+.areas-content h2 {
+  color:var(--forest);
+  text-align:center;
+  font-size:28px;
+}
+
+.areas-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+  margin-top:28px;
+}
+
+.area-item {
+  background:var(--cream);
+  border-radius:9px;
+  padding:20px;
+  text-align:center;
+  border-bottom:3px solid var(--leaf);
+}
+
+.area-item strong {
+  color:var(--forest);
+  display:block;
+  margin-bottom:7px;
+}
+
+.closing-section {
+  padding:50px 22px;
+  text-align:center;
+}
+
+.closing-section h2 {
+  color:var(--forest);
+  font-size:29px;
+}
+
+.closing-section p {
+  max-width:800px;
+  margin:12px auto 22px;
+}
+
+.action-button {
+  display:inline-block;
+  background:var(--forest);
+  color:white;
+  text-decoration:none;
+  padding:12px 23px;
+  border-radius:6px;
+  font-weight:bold;
+  margin:8px 5px;
+  transition:background .2s;
+}
+
+.action-button:hover { background:var(--green); }
+
+.action-button.secondary {
+  background:var(--gold);
+  color:var(--forest);
+}
+
+.action-button.secondary:hover { background:#e5bd6a; }
+
+.note {
+  max-width:850px;
+  margin:30px auto 0;
+  padding:18px 22px;
+  background:#fff;
+  border-left:4px solid var(--gold);
+  border-radius:5px;
+  text-align:left;
+}
+
+footer {
+  background:var(--forest);
+  color:white;
+  text-align:center;
+  padding:28px 20px;
+}
+
+footer a {
+  color:#f1d58f;
+  text-decoration:none;
+}
+
+footer p { margin:6px 0; }
+
+@media(max-width:900px) {
+  .nav-container { flex-wrap:wrap; }
+
+  .menu-toggle { display:block; }
+
+  nav {
+    display:none;
+    width:100%;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:12px;
+    padding:12px 0;
+  }
+
+  nav.show { display:flex; }
+  nav a { font-size:15px; }
+  .language-flags { margin-top:5px; }
+}
+
+@media(max-width:700px) {
+  .partnership-grid,
+  .exchange-grid { grid-template-columns:1fr; }
+
+  .areas-grid { grid-template-columns:1fr; }
+
+  .hero {
+    min-height:260px;
+    background-size:contain;
+    background-color:var(--forest);
+  }
+
+  .hero p { font-size:16px; }
+
+  .container { padding:40px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav-container">
+
+    <a class="logo" href="../index-fr.html">
+      <img src="../JaFarm%20Logo%20Website%20%26%20Presentation.png" alt="Logo JaFarm LLC">
+    </a>
+
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+      ☰ Menu
+    </button>
+
+    <nav id="mainNav">
+      <a href="../index-fr.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="agriculture-durable.html">Agriculture durable</a>
+      <a href="elevage-aquaculture.html">Élevage et aquaculture</a>
+      <a href="solutions-agricoles-integrees.html">Solutions intégrées</a>
+      <a href="impact-communautaire.html">Impact communautaire</a>
+      <a href="notre-terrain.html">Notre terrain</a>
+      <a href="opportunites-partenariat.html" class="active">Partenariats</a>
+      <a href="contactez-jafarm.html">Contact</a>
+
+      <div class="language-flags">
+        <a href="partnership-opportunities.html" aria-label="English">
+          <img src="../us-flag.png" alt="English">
+        </a>
+        <a href="opportunites-partenariat.html" aria-label="Français">
+          <img src="../fr-flag.png" alt="Français">
+        </a>
+      </div>
+    </nav>
+
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Possibilités de partenariat</h1>
+    <p>Construire des relations porteuses de sens pour faire progresser l’agriculture durable, l’éducation, l’innovation et le développement communautaire en Haïti.</p>
+  </div>
+</section>
+
+<main>
+
+  <section class="container">
+
+    <h2 class="section-heading">Grandissons ensemble avec JaFarm</h2>
+
+    <p class="intro">
+      JaFarm souhaite collaborer avec des entreprises agricoles,
+      des universités, des établissements de recherche, des organisations
+      de développement, des professionnels, des agriculteurs et des
+      particuliers qui partagent notre engagement en faveur de
+      l’agriculture durable et d’un avenir meilleur pour Haïti.
+      Grâce à des partenariats constructifs, nous voulons mettre en
+      relation les connaissances, les ressources, les personnes et
+      les possibilités afin de soutenir un progrès durable dans
+      les communautés agricoles.
+    </p>
+
+    <div class="partnership-grid">
+
+      <div class="partnership-card">
+        <div class="card-icon">🎓</div>
+        <h3>Partenariats éducatifs et universitaires</h3>
+        <p>
+          Nous souhaitons établir des relations avec des universités
+          locales et internationales, des écoles d’agriculture et
+          des établissements d’enseignement.
+        </p>
+        <ul>
+          <li>Possibilités de stages pour les étudiants locaux et internationaux en agronomie.</li>
+          <li>Collaboration universitaire et expériences d’apprentissage pratique.</li>
+          <li>Visites pédagogiques et sorties éducatives sur le terrain.</li>
+          <li>Projets de recherche et initiatives de partage des connaissances.</li>
+        </ul>
+      </div>
+
+      <div class="partnership-card">
+        <div class="card-icon">🌱</div>
+        <h3>Partenariats agricoles et techniques</h3>
+        <p>
+          Nous accueillons les possibilités de collaboration avec
+          des entreprises agricoles, des spécialistes techniques et
+          des organisations engagées dans l’agriculture durable.
+        </p>
+        <ul>
+          <li>Conseils techniques et expertise professionnelle.</li>
+          <li>Production végétale et élevage durables.</li>
+          <li>Conservation des sols, irrigation et gestion de l’eau.</li>
+          <li>Technologies agricoles et solutions d’agriculture intégrée.</li>
+        </ul>
+      </div>
+
+      <div class="partnership-card">
+        <div class="card-icon">🤝</div>
+        <h3>Soutien financier et soutien aux projets</h3>
+        <p>
+          Les partenaires peuvent contribuer au développement de
+          JaFarm par le parrainage financier et le soutien à des
+          besoins spécifiques de nos projets.
+        </p>
+        <ul>
+          <li>Développement des infrastructures et des équipements agricoles.</li>
+          <li>Production agricole et initiatives éducatives.</li>
+          <li>Programmes communautaires et activités de terrain.</li>
+          <li>Collaboration à long terme et parrainage de projets.</li>
+        </ul>
+      </div>
+
+      <div class="partnership-card">
+        <div class="card-icon">🛠️</div>
+        <h3>Équipements, fournitures et contributions en nature</h3>
+        <p>
+          Les organisations et les particuliers peuvent explorer
+          différentes façons de soutenir le développement pratique
+          de la ferme par des ressources et du matériel.
+        </p>
+        <ul>
+          <li>Outils, machines et équipements agricoles.</li>
+          <li>Semences, fournitures pour l’élevage et matériel agricole.</li>
+          <li>Ressources techniques et matériel pédagogique.</li>
+          <li>Dons de services et assistance professionnelle.</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="exchange-section">
+
+    <div class="exchange-content">
+
+      <h2>Programme international d’échanges agricoles et de renforcement des capacités</h2>
+
+      <p class="exchange-intro">
+        JaFarm souhaite mettre en place un programme international
+        d’échanges agricoles dans les deux sens, reliant Haïti à des
+        universités, des entreprises agricoles, des établissements
+        de recherche et des organisations d’agriculture durable à
+        travers le monde. Cette initiative cherchera à offrir aux
+        étudiants haïtiens en agronomie des possibilités de stages
+        internationaux, de formation professionnelle et d’expérience
+        agricole pratique à l’étranger. En retour, JaFarm travaillera
+        à accueillir en Haïti des agronomes, des ingénieurs agricoles,
+        des chercheurs et d’autres professionnels internationaux
+        afin d’animer des séminaires, d’organiser des ateliers,
+        de proposer des formations pratiques et de partager leurs
+        connaissances avec les étudiants, les agriculteurs et les
+        communautés agricoles locales. Cette collaboration dans
+        les deux sens vise à renforcer les capacités agricoles
+        locales, encourager l’innovation, développer des réseaux
+        professionnels et contribuer à un avenir agricole plus
+        durable et plus productif pour Haïti.
+      </p>
+
+      <div class="exchange-grid">
+
+        <div class="exchange-card">
+          <h3>1. Possibilités à l’étranger pour les étudiants haïtiens</h3>
+          <p>
+            JaFarm cherchera à établir des partenariats permettant
+            aux étudiants haïtiens en agronomie et aux jeunes
+            professionnels agricoles d’accéder à des possibilités
+            d’apprentissage à l’international.
+          </p>
+          <ul>
+            <li>Stages internationaux et placements en formation pratique.</li>
+            <li>Expérience pratique auprès d’entreprises agricoles et de fermes.</li>
+            <li>Découverte de pratiques agricoles modernes et durables.</li>
+            <li>Mentorat professionnel et réseautage international.</li>
+            <li>Possibilités d’apprentissage auprès d’universités et d’instituts de recherche.</li>
+          </ul>
+        </div>
+
+        <div class="exchange-card">
+          <h3>2. Des professionnels internationaux au service du partage des connaissances en Haïti</h3>
+          <p>
+            JaFarm souhaite également accueillir des professionnels
+            internationaux prêts à mettre leurs connaissances et
+            leur expérience au service du développement agricole
+            en Haïti.
+          </p>
+          <ul>
+            <li>Visites d’agronomes, d’ingénieurs agricoles et de chercheurs.</li>
+            <li>Séminaires éducatifs et présentations professionnelles.</li>
+            <li>Ateliers pratiques pour les étudiants et les agriculteurs locaux.</li>
+            <li>Démonstrations de techniques agricoles durables.</li>
+            <li>Échanges de connaissances avec les communautés agricoles locales.</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="note">
+        <strong>Une expérience d’apprentissage partagée :</strong>
+        Cette initiative constitue un objectif de partenariat à long terme.
+        JaFarm travaillera à développer des relations institutionnelles,
+        à identifier les organisations participantes et à explorer
+        les possibilités de formation, de soutien aux déplacements,
+        de stages et d’échanges professionnels. Les stages et les
+        activités spécifiques dépendront des futurs partenariats
+        et des ressources disponibles.
+      </div>
+
+    </div>
+  </section>
+
+  <section class="areas-section">
+
+    <div class="areas-content">
+
+      <h2>Domaines de collaboration</h2>
+
+      <p class="section-intro">
+        Nous souhaitons particulièrement établir des partenariats
+        qui favorisent le partage des connaissances pratiques,
+        le renforcement des systèmes agricoles, la responsabilité
+        environnementale et les possibilités offertes aux communautés.
+      </p>
+
+      <div class="areas-grid">
+
+        <div class="area-item">
+          <strong>🌾 Production végétale durable</strong>
+          Santé des sols, gestion des cultures, semences et pratiques agricoles responsables.
+        </div>
+
+        <div class="area-item">
+          <strong>🐖 Élevage et aquaculture</strong>
+          Gestion des animaux, nutrition, production piscicole et intégration agricole.
+        </div>
+
+        <div class="area-item">
+          <strong>💧 Eau et irrigation</strong>
+          Accès à l’eau, irrigation efficace et gestion des ressources.
+        </div>
+
+        <div class="area-item">
+          <strong>🌍 Protection de l’environnement</strong>
+          Conservation des sols, gestion des déchets, compostage et durabilité.
+        </div>
+
+        <div class="area-item">
+          <strong>💡 Innovation agricole</strong>
+          Technologies adaptées, énergies renouvelables et solutions agricoles pratiques.
+        </div>
+
+        <div class="area-item">
+          <strong>👩‍🌾 Éducation communautaire</strong>
+          Formation, participation des jeunes et des femmes, développement des compétences des agriculteurs.
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="closing-section">
+
+    <h2>Construisons des partenariats qui font la différence</h2>
+
+    <p>
+      Que vous représentiez une université, une entreprise agricole,
+      un établissement de recherche, une organisation de développement
+      ou que vous soyez un professionnel indépendant, nous vous
+      invitons à communiquer avec JaFarm. Ensemble, nous pouvons
+      explorer des possibilités de partage des connaissances,
+      de renforcement des compétences agricoles, de soutien aux
+      communautés locales et de contribution à un avenir agricole
+      durable pour Haïti.
+    </p>
+
+    <a class="action-button" href="contactez-jafarm.html">
+      Contactez JaFarm
+    </a>
+
+    <a class="action-button secondary"
+       href="mailto:info@jafarmorganic.com?subject=Proposition%20de%20partenariat%20-%20JaFarm">
+      Proposer un partenariat
+    </a>
+
+  </section>
+
+</main>
+
+<footer>
+  <p><strong>JaFarm LLC</strong></p>
+  <p>Construire un avenir agricole durable pour Haïti.</p>
+  <p>
+    <a href="mailto:info@jafarmorganic.com">info@jafarmorganic.com</a>
+  </p>
+  <p><a href="../index-fr.html">www.jafarmorganic.com</a></p>
+  <p>© 2026 JaFarm LLC. Tous droits réservés.</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  const nav = document.getElementById("mainNav");
+  const button = document.querySelector(".menu-toggle");
+  nav.classList.toggle("show");
+  const isOpen = nav.classList.contains("show");
+  button.setAttribute("aria-expanded", isOpen);
+}
+</script>
+
+</body>
+</html>
+
