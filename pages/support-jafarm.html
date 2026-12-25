@@ -85,7 +85,20 @@ nav a.current {
   text-decoration:underline;
   text-underline-offset:5px;
 }
+/* Permanent Support JaFarm navigation button */
+nav a[href="support-jafarm.html"] {
+  background:var(--forest);
+  color:white;
+  padding:8px 12px;
+  border-radius:6px;
+  text-decoration:none;
+  transition:background .2s, color .2s;
+}
 
+nav a[href="support-jafarm.html"]:hover {
+  background:var(--gold);
+  color:var(--forest);
+}
 .language {
   display:flex;
   align-items:center;
