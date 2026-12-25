@@ -25,6 +25,20 @@ header{background:white;padding:12px 5%;display:flex;align-items:center;justify-
 nav{display:flex;align-items:center;gap:15px}
 nav a{color:var(--forest);font-size:13px;font-weight:600}
 nav a:hover{color:var(--gold)}
+  /* Permanent Support JaFarm navigation button */
+nav a[href="support-jafarm.html"] {
+  background:var(--forest);
+  color:white;
+  padding:8px 12px;
+  border-radius:6px;
+  text-decoration:none;
+  transition:background .2s, color .2s;
+}
+
+nav a[href="support-jafarm.html"]:hover {
+  background:var(--gold);
+  color:var(--forest);
+}
 .languages{display:flex;gap:10px;align-items:center}
 .menu-toggle{display:none;background:var(--forest);color:white;border:0;border-radius:5px;padding:9px 13px;font-size:20px;cursor:pointer}
 .hero {
@@ -92,6 +106,7 @@ section{padding:50px 6%}
 <a href="integrated-farm-solutions.html">Solutions</a>
 <a href="community-impact.html">Community</a>
 <a href="our-land.html">Our Land</a>
+  <a href="support-jafarm.html">Support JaFarm</a>
 <a href="founder-partnerships-contact.html">Contact</a>
 </nav>
 <div class="languages">
