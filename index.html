@@ -81,7 +81,19 @@ nav a {
 }
 
 nav a:hover { color: var(--gold); }
+/* Permanent Support JaFarm navigation button */
+nav a[href="pages/support-jafarm.html"] {
+  background:var(--forest);
+  color:white;
+  padding:8px 12px;
+  border-radius:6px;
+  transition:background .2s, color .2s;
+}
 
+nav a[href="pages/support-jafarm.html"]:hover {
+  background:var(--gold);
+  color:var(--forest);
+}
 .languages {
   display: flex;
   gap: 12px;
@@ -351,7 +363,7 @@ footer a { color: #E8C36F; }
 
   <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
 
-  <nav id="mainNav">
+    <nav id="mainNav">
     <a href="index.html">Home</a>
     <a href="pages/about.html">About</a>
     <a href="pages/sustainable-agriculture.html">Agriculture</a>
@@ -359,6 +371,7 @@ footer a { color: #E8C36F; }
     <a href="pages/integrated-farm-solutions.html">Solutions</a>
     <a href="pages/community-impact.html">Community</a>
     <a href="pages/our-land.html">Our Land</a>
+    <a href="pages/support-jafarm.html">Support JaFarm</a>
     <a href="pages/founder-partnerships-contact.html">Contact</a>
   </nav>
 
