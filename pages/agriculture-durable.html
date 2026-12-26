@@ -42,16 +42,19 @@ nav a[href="soutenir-jafarm.html"]:hover {
 .languages{display:flex;gap:10px;align-items:center}
 .menu-toggle{display:none;background:var(--forest);color:white;border:0;border-radius:5px;padding:9px 13px;font-size:20px;cursor:pointer}
 .hero {
-  min-height: 0;
-  aspect-ratio: 5 / 3;
-  padding: 60px 8%;
-  display: flex;
-  align-items: center;
-  background:
-    linear-gradient(rgba(10,35,20,.10),rgba(10,35,20,.10)),
-    url("../jafarm-home-banner.png") center center / 100% 100% no-repeat;
-  background-color: #174B35;
-  color: white;
+  min-height:230px;
+  aspect-ratio:auto;
+  padding:50px 8%;
+  display:flex;
+  align-items:center;
+  background:linear-gradient(
+    120deg,
+    #EAF1E5 0%,
+    #F7F6F0 65%,
+    #F2E4C1 100%
+  );
+  border-bottom:3px solid #D6A84F;
+  color:#174B35;
 }
 .hero h1{font-size:clamp(34px,5vw,55px);line-height:1.2;margin-bottom:15px}
 .hero p{font-size:18px;max-width:720px}
@@ -81,13 +84,19 @@ nav a{width:100%;padding:11px 5px;border-top:1px solid #eee;font-size:15px}
 .languages{margin-left:auto}
 .grid{grid-template-columns:repeat(2,1fr)}
 }
-@media(max-width:550px){.brand{font-size:20px}.brand img{width:43px;height:43px}.grid{grid-template-columns:1fr}section{padding:50px 6%}.hero{min-height:300px;padding:55px 7%}}
+@media(max-width:550px){
+  .brand{font-size:20px}
+  .brand img{width:43px;height:43px}
+  .grid{grid-template-columns:1fr}
+  section{padding:50px 6%}
+  .hero{min-height:190px;padding:40px 7%}
+}
 </style>
 </head>
 <body>
 <header>
 <a class="brand" href="../index-fr.html">
-<img src="../JaFarm%20Logo%20Website%20%26%20Presentation.png" alt="Logo JaFarm">
+<img src="../JaFarm%20Small%20Logo.png" alt="Logo JaFarm">
 <div>JaFarm<span> LLC</span></div>
 </a>
 <button class="menu-toggle" onclick="toggleMenu()" aria-label="Ouvrir le menu de navigation" aria-expanded="false">☰</button>
@@ -100,7 +109,8 @@ nav a{width:100%;padding:11px 5px;border-top:1px solid #eee;font-size:15px}
 <a href="impact-communautaire.html">Communauté</a>
 <a href="notre-terrain.html">Notre terrain</a>
 <a href="soutenir-jafarm.html">Soutenir JaFarm</a>
-<a href="fondateur-partenariats-contact.html">Contact</a>
+<a href="opportunites-partenariat.html">Partenariats</a>
+<a href="contactez-jafarm.html">Contact</a>
 </nav>
 <div class="languages">
 <a href="sustainable-agriculture.html" aria-label="English"><img src="../us-flag.png" alt="English" width="32" height="22"></a>
