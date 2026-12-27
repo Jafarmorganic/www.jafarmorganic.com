@@ -107,16 +107,19 @@ nav a.current {
 }
 
 .hero {
-  min-height:0;
-  aspect-ratio:5 / 3;
-  padding:60px 8%;
+  min-height:230px;
+  aspect-ratio:auto;
+  padding:50px 8%;
   display:flex;
   align-items:center;
-  background:
-    linear-gradient(rgba(10,35,20,.18),rgba(10,35,20,.18)),
-    url("../jafarm-home-banner.png") center center / 100% 100% no-repeat;
-  background-color:var(--forest);
-  color:white;
+  background:linear-gradient(
+    120deg,
+    #E5EFE8 0%,
+    #F7F6F0 55%,
+    #DCEBE7 100%
+  );
+  border-bottom:3px solid #D6A84F;
+  color:#174B35;
 }
 
 .hero-content { max-width:750px; }
@@ -299,11 +302,10 @@ footer {
     padding:5px 0;
   }
 
-  .hero {
-    min-height:300px;
-    padding:55px 7%;
+    .hero {
+    min-height:200px;
+    padding:40px 7%;
     aspect-ratio:auto;
-    background-size:contain;
   }
 
   .hero h1 { font-size:34px; }
