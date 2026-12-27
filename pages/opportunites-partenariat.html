@@ -111,20 +111,25 @@ nav a[href="soutenir-jafarm.html"]:hover {
 }
 
 .hero {
-  min-height:300px;
-  background:
-    linear-gradient(rgba(23,75,53,.35),rgba(23,75,53,.35)),
-    url("../jafarm-home-banner.png") center center / 100% 100% no-repeat;
+  min-height:230px;
+  aspect-ratio:auto;
+  background:linear-gradient(
+    120deg,
+    #E5EFE8 0%,
+    #F7F6F0 55%,
+    #DCEBE7 100%
+  );
+  border-bottom:3px solid #D6A84F;
   display:flex;
   align-items:center;
   justify-content:center;
   text-align:center;
-  padding:45px 20px;
+  padding:50px 8%;
 }
 
 .hero-content {
   max-width:900px;
-  color:white;
+  color:var(--forest);
 }
 
 .hero h1 {
@@ -367,10 +372,9 @@ footer p { margin:6px 0; }
 
   .areas-grid { grid-template-columns:1fr; }
 
-  .hero {
-    min-height:260px;
-    background-size:contain;
-    background-color:var(--forest);
+    .hero {
+    min-height:200px;
+    padding:40px 7%;
   }
 
   .hero p { font-size:16px; }
@@ -427,7 +431,39 @@ footer p { margin:6px 0; }
 
 <main>
 
-  <section class="container">
+    <section class="container">
+
+    <div class="note" style="text-align:center; border-left:5px solid var(--leaf);">
+      <h2 style="color:var(--forest); margin-bottom:15px;">
+        À propos de JaFarm LLC
+      </h2>
+
+      <p>
+        JaFarm LLC est une initiative agricole et environnementale
+        en développement qui relie les États-Unis et Haïti autour
+        d'une vision axée sur l'agriculture durable, la sécurité
+        alimentaire, la protection de l'environnement et le
+        développement communautaire.
+      </p>
+
+      <p style="margin-top:14px;">
+        Notre premier projet de développement agricole est situé
+        sur environ deux acres de terrain à Anse d'Hainault,
+        dans le département de la Grand'Anse. Nous travaillons
+        à la mise en place d'un modèle agricole intégré comprenant
+        la production végétale durable, l'élevage, une future
+        activité aquacole, l'accès à l'eau, l'irrigation et
+        l'éducation agricole.
+      </p>
+
+      <p style="margin-top:14px;">
+        À travers cette initiative, nous souhaitons créer des
+        possibilités concrètes d'apprentissage, renforcer les
+        capacités agricoles locales, soutenir les agriculteurs,
+        les femmes et les jeunes, et contribuer à un système
+        alimentaire local plus résilient.
+      </p>
+    </div>
 
     <h2 class="section-heading">Grandissons ensemble avec JaFarm</h2>
 
