@@ -58,8 +58,23 @@ nav {
   display:flex;
   align-items:center;
   justify-content:flex-end;
-  flex-wrap:wrap;
-  gap:13px;
+  flex-wrap:nowrap;
+  gap:9px;
+  white-space:nowrap;
+  flex:1;
+}
+
+nav a {
+  flex-shrink:0;
+  font-size:12px;
+}
+
+.language-flags {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  flex-shrink:0;
+  margin-left:5px;
 }
 
 nav a {
